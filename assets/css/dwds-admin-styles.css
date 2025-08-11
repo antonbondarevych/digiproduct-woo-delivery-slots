@@ -1,0 +1,62 @@
+.table-branches td,
+.table-delivery td {
+  padding: 15px 10px;
+}
+.table-branches th.short-width,
+.table-delivery th.short-width {
+  width: 5%;
+}
+a.highlight {
+  text-decoration: underline;
+}
+textarea {
+  padding: 5px 5px 5px 10px;
+}
+textarea.high {
+  min-height: 100px;
+}
+#delivery-tabs ul li {
+  padding: 0;
+  margin-bottom: 0;
+}
+#delivery-tabs ul li a {
+  padding: 5px 10px;
+  display: block;
+}
+.form-table tr td.padding-left-zero {
+  padding-left: 0;
+}
+.pt-25 {
+  padding-top: 25px;
+}
+.wdws-geenral-options-form input[type='checkbox'],
+.holidays-calendar-page input[type='checkbox'] {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: unset;
+  margin-bottom: -1px;
+}
+.wdws-geenral-options-form input[type='checkbox']:checked::before,
+.holidays-calendar-pageinput[type='checkbox']:checked::before {
+  content: '';
+  width: 1.25rem;
+  height: 1.25rem;
+  transition-property: all !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+#wpfooter {
+  display: none;
+}
+.wdws-geenral-options-form .label-content {
+  max-width: 300px;
+}
+.holidays-calendar-page {
+  background-color: #fff;
+}
+.holidays-calendar-page #accordion-collapse h2 span {
+  font-weight: bold;
+}
+table.widefat.table-branches input.toggle-branch-enabled {
+  display: none;
+}
